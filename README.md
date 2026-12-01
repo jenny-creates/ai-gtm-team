@@ -1,5 +1,7 @@
 # Ditt AI GTM-team
 
+> 🇬🇧 **In English:** A complete go-to-market team built in Claude, with 8 departments, 48 prompt resources and one shared context file, from research to revenue. The prompts are written in Swedish, but Claude can work in English if you ask it to.
+
 **8 avdelningar. 48 resurser. 1 kontextfil.**
 Ett komplett go-to-market-team byggt i Claude – från research till intäkter.
 
