@@ -76,3 +76,7 @@ ai-gtm-team/
 ## Licens
 
 MIT – använd, ändra och dela fritt.
+
+## Gillar du det här?
+
+Ge repot en ⭐ så hittar fler det, och följ mig här på GitHub för fler AI-skills och verktyg för marknadsteam.
